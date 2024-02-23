@@ -1,1 +1,1 @@
-Welcome to the q-aware-labs wiki!
+Welcome to the Bias Insights project!
